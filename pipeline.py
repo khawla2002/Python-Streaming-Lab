@@ -8,19 +8,6 @@ a real streaming pipeline.
 
 import threading
 from queue import Queue
-from producer import CSVProducer
-from consumer import Consumer
-
-def main():
-    
-
-
-if __name__ == "__main__":
-    print("Starting the Python Streaming Pipeline...")
-    main()
-
-import threading
-from queue import Queue
 
 from producer import CSVProducer
 from consumer import Consumer
