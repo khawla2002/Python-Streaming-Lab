@@ -12,18 +12,7 @@ from producer import CSVProducer
 from consumer import Consumer
 
 def main():
-    """
-    TODO:
-    - Create the shared queue.
-    - Instantiate the producer and consumer.
-    - Create a thread for each.
-    - Start both threads.
-    - Optionally join them so the program runs continuously.
-
-    The students should run:
-        python pipeline.py
-    and observe live streaming behavior.
-    """
+    
 
 
 if __name__ == "__main__":
